@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; media-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>InkFlow · Watch Demo</title>
+    <link rel="icon" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./demo.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./index.html"><img src="./icon.svg" width="28" height="32" alt="" />InkFlow</a>
+        <span class="edition">Product walkthrough</span>
+        <span class="flag">Synthetic data</span>
+        <a class="return" href="./index.html"><span aria-hidden="true">←</span> Back to snapshot</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="kicker">Watch Demo <i></i> 1 min 46 sec</div>
+      <h1>How a late pigment shipment blocks an ink order</h1>
+      <div class="screening">
+        <div>
+          <video controls playsinline preload="metadata" width="1440" height="1000"
+                 aria-label="InkFlow walkthrough for order 74858" aria-describedby="format">
+            <source src="./InkFlow-Demo.mp4" type="video/mp4" />
+            Your browser cannot play this video. Use the MP4 link below.
+          </video>
+          <div class="row playback">
+            <p id="format">Silent video with on-screen captions</p>
+            <a href="./InkFlow-Demo.mp4" download>Download MP4</a>
+          </div>
+        </div>
+        <section class="panel recap">
+          <div class="mini">Order 74858</div>
+          <h2>What to check before promising a date</h2>
+          <p><b>Start with the order.</b> The customer ordered 503 kg of Ink 25. After dispatches of 152.029 kg, the plant still needs to make 350.971 kg.</p>
+          <p><b>Check the recipe.</b> Plant 5 has 40 kg of Pigment 5. The batch needs 85 kg, so production depends on purchase order PO4343.</p>
+          <p><b>Confirm the receipt.</b> A July 11 arrival allows the batch to start if inspection clears that day. July 15 misses the July 13 cutoff.</p>
+          <a class="primary" href="./index.html#order/expected">Compare the two scenarios <span aria-hidden="true">→</span></a>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>The recording includes Ask InkFlow and data checks from the full local application.</span>
+      <a href="./index.html#system">Explore the engineering →</a>
+    </footer>
+  </body>
+</html>

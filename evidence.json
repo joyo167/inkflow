@@ -1,0 +1,71 @@
+{
+  "engineering": {
+    "after": 182,
+    "analytics": 30,
+    "before": 183,
+    "delta": 869170,
+    "desks": 10,
+    "improvement": "2025-09-21",
+    "objects": 57,
+    "recovery": "2026-12-25",
+    "silver": 38,
+    "weeks": 25
+  },
+  "history": {
+    "batch": 81710,
+    "dispatches": [
+      {
+        "day": "2025-12-30",
+        "grams": 86440,
+        "sale": 99736,
+        "shipment": 132682
+      },
+      {
+        "day": "2025-12-30",
+        "grams": 206000,
+        "sale": 99787,
+        "shipment": 132683
+      }
+    ],
+    "effective": "2025-12-30",
+    "held": 199357,
+    "hold": 11169,
+    "ink": 46,
+    "input": 500000,
+    "known": "2025-12-31",
+    "loss": 4138,
+    "output": 491797,
+    "recovery": 4065
+  },
+  "order": {
+    "base": 0,
+    "batch": "W5-D5-14",
+    "delayed": "2025-07-15",
+    "demand": 350971,
+    "dispatched": 152029,
+    "end": "2025-07-13",
+    "expected": "2025-07-11",
+    "gap": 45000,
+    "ink": 25,
+    "issue": "2025-07-04",
+    "line": 86692,
+    "opening": 40000,
+    "ordered": 503000,
+    "output": 489250,
+    "pigment": 5,
+    "placed": "2025-07-01",
+    "plant": 5,
+    "po": "PO4343",
+    "receipt": 7500000,
+    "recipe": 50,
+    "required": 85000,
+    "sale": 74858,
+    "slow": 350971,
+    "start": "2025-07-11"
+  },
+  "origin": "2025-07-06",
+  "scenario": "committed-integer",
+  "through": "2025-12-31",
+  "version": "8a.1",
+  "watermark": 37
+}

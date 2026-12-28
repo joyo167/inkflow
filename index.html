@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>InkFlow · Interactive snapshot</title>
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzNiI+PHBhdGggZmlsbD0iIzA4N2U3OSIgZD0iTTE2IDBDMTAgOSAxIDE2IDIgMjNhMTQgMTQgMCAwIDAgMjgtMUMzMCAxNSAyMiA4IDE2IDBaIi8+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik01IDI0QzExIDI0IDE3IDIzIDI2IDE1UTE5IDI4IDUgMjRaTTkgMjlRMjAgMjggMjYgMjJRMjMgMzEgOSAyOVoiLz48L3N2Zz4K" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./demo.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to investigation</a>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <img src="./icon.svg" width="28" height="32" alt="" />InkFlow
+        </div>
+        <span class="edition">Interactive snapshot</span>
+        <span class="flag">Synthetic data</span>
+        <a class="watch" href="./video.html">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1l12 7-12 7z" /></svg>
+          Watch Demo
+        </a>
+        <button id="reset">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4v6h6M3 10a9 9 0 1 1 1 7" /></svg
+          >Reset
+        </button>
+      </div>
+    </header>
+    <nav class="wrap" aria-label="Investigations">
+      <a id="order" href="#order">Order 74858</a
+      ><a id="batch" href="#batch">Batch 81710</a
+      ><a id="system" href="#system">Engineering</a>
+    </nav>
+    <main class="wrap" tabindex="-1" id="content">
+      <p role="status">Verifying local evidence…</p>
+      <noscript>Enable JavaScript to inspect this snapshot.</noscript>
+    </main>
+    <footer class="wrap">
+      <span>Interactive snapshot · Synthetic factory</span
+      ><span>Two saved scenarios · Full product runs locally</span>
+    </footer>
+  </body>
+</html>
